@@ -4,13 +4,13 @@
 	<title>Anil Game</title>
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="icon" href="E:\Program\img\Very_Angry_Emoji.png">
 	<style type="text/css">
 		/*body{height: 100px;width: 100px;overflow: hidden;}*/
 		.back
 		{
-			background-image: url(https://raw.githubusercontent.com/anilkumar70868-oss/IA_Design_HTML_Compare/refs/heads/main/anna.jpg);
+			background-image: url(https://raw.githubusercontent.com/anilkumar70868-oss/AnilGame/refs/heads/main/anna.jpg);
 			background-repeat:repeat;
 			background-size: 100%;
 
@@ -19,26 +19,26 @@
 		.mole
 		{
 
-			border-radius: 100px 100px 100px 100px;
-			height: 100px;
-			width: 150px;
+			
+			height: 200px;
+			width: 170px;
 			position: absolute;
 
-			background-image: url(https://raw.githubusercontent.com/anilkumar70868-oss/IA_Design_HTML_Compare/refs/heads/main/ak.png);
-			background-size: 160px;
+			background-image: url(https://raw.githubusercontent.com/anilkumar70868-oss/AnilGame/refs/heads/main/ak.png);
+			background-size: 170px;
 			background-repeat: no-repeat;
 		}
 
-		#mole1{left: 125px;top: 2000px;}
+		#mole1{left: 100px;top: 2000px;}
 		#mole2{left: 250px;top: 3200px;}
-		#mole3{left: 375px;top:  2200px;}
-		#mole4{left: 500px;top: 2000px;}
-		#mole5{left: 625px;top:  2000px;}
-		#mole6{left: 750px;top: 3200px}
-		#mole7{left: 825px;top:  1800px;}
-		#mole8{left: 1000px;top: 2400px}
-		#mole9{left: 1125px;top: 2800px;}
-		#mole0{left: 1250px;top: 2200px}
+		#mole3{left: 400px;top:  2200px;}
+		#mole4{left: 550px;top: 2000px;}
+		#mole5{left: 700px;top:  2000px;}
+		#mole6{left: 850px;top: 3200px}
+		#mole7{left: 1000px;top:  1800px;}
+		#mole8{left: 1150px;top: 2400px}
+		#mole9{left: 1300px;top: 2800px;}
+		#mole0{left: 1550px;top: 2200px}
 
 		.game-over-modal{
 			display: none;
@@ -131,7 +131,7 @@
 				$(".mole").each(function(){
 					var $bird = $(this);
 					$bird.stop(true, true);
-					$bird.css("background-image", "url(https://raw.githubusercontent.com/anilkumar70868-oss/IA_Design_HTML_Compare/refs/heads/main/ak.png)");
+					$bird.css("background-image", "url(https://raw.githubusercontent.com/anilkumar70868-oss/AnilGame/refs/heads/main/ak.png)");
 					$bird.css("top", $bird.data("originalTop"));
 					riseToTop($bird);
 				});
@@ -146,13 +146,13 @@
 				var $bird = $(this);
 				hitSound.currentTime = 0;
 				hitSound.play();
-				$bird.css("background-image","url(https://raw.githubusercontent.com/anilkumar70868-oss/IA_Design_HTML_Compare/refs/heads/main/an.png)");
+				$bird.css("background-image","url(https://raw.githubusercontent.com/anilkumar70868-oss/AnilGame/refs/heads/main/an.png)");
 				$bird.stop().animate({top: '1200px'},1200, function(){
 					if (gameOver) return;
 					score = score + 1;
 					$(".score").text("SCORE:"+ score);
 
-					$bird.css("background-image","url(https://raw.githubusercontent.com/anilkumar70868-oss/IA_Design_HTML_Compare/refs/heads/main/ak.png)");
+					$bird.css("background-image","url(https://raw.githubusercontent.com/anilkumar70868-oss/AnilGame/refs/heads/main/ak.png)");
 					riseToTop($bird);
 				});
 			});
